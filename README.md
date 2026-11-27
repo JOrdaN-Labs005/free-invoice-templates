@@ -1,5 +1,7 @@
 # Free invoice, estimate and receipt templates: Word, Excel, Google Docs and Google Sheets
 
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/billsmith-app "Verified by NoLoginTools.org")
+
 Blank invoice, estimate, quote and receipt templates for tradespeople, freelancers and small businesses in the **US** and the **UK**. Free to use for anything (CC0), no sign-up, no watermark.
 
 | Template | US (US Letter, dollars) | UK (A4, pounds) |
